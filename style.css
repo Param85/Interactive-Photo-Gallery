@@ -1,0 +1,28 @@
+#image {
+    width: 500px;
+    height: 300px;
+    border: 2px solid black;
+    text-align: center;
+    line-height: 300px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    
+}
+
+img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    margin: 5px;
+    cursor: pointer;
+    border: 2px solid transparent; /* Prevents jumping when focus border is added */
+}
+
+/* Visual indicator for keyboard users */
+img:focus {
+    outline: none;
+    border: 3px solid #007bff;
+}
